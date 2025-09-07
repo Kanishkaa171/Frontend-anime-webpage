@@ -1,0 +1,821 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+:root{
+    --red: #E50914;
+    --black: #000000;
+    --light-color: #181818;
+    --box-shadow: 0.5rem 1.5rem rgba(0,0,0, .1);
+}
+
+*{
+    font-family: 'Nunito' sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    outline: none;
+    border: none;
+    text-transform: capitalize;
+    transition: all .3s linear;
+}
+html{
+    font-size: 62.5%;
+    overflow-x: hidden;
+    scroll-padding-top: 5.5rem;
+}
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: var(--black);
+    padding: 1rem 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+    box-shadow: var(--box-shadow);
+}
+header .logo{
+    color: var(--red);
+    font-size: 3.5rem;
+    font-weight: bolder;
+}
+header .logo i{
+    color: var(--red);
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 0 1.5rem;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: bold;
+    transition: color 0.3s ease;
+    display: inline-block;
+}
+
+nav ul li a:hover {
+    color: var(--red);
+    display: inline-block;
+}
+header .icons i,
+header .icons a{
+    cursor: pointer;
+    margin-left:  .5rem;
+    height: 4.5rem;
+    line-height: 4.5rem;
+    width: 4.5rem;
+    text-align: center;
+    font-size: 1.7rem;
+    color: #fff;
+    border-radius: 50%;
+    background: var(--red);
+}
+header .icons i:hover,
+header .icons a:hover{
+    color: var(--red);
+    background: #fff;
+    transform: rotate(360deg);
+}
+header .icons #bars{
+    display: none;
+}
+.Home{
+    padding:0;
+
+}
+.Home  .box{
+    min-height: 100vh;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    align-items: center;
+    background-size: cover !important;
+    background-position: center !important;
+    justify-content: flex-end;
+    padding: 2rem 9%;
+    
+    
+}
+section:nth-child(even){
+    background: var(--light-color);
+}
+.heading{
+    text-align: center;
+    color: var(--red);
+    margin-bottom: 3rem;
+    font-size:4rem;
+}
+.Home .btn{
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: var(--red);
+    color: #fff;
+    border: 2px #faf612;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s ease;
+    text-transform: uppercase;
+    margin-right: 0 auto;
+    transform: scale(1.05);
+}
+.Home .btn:hover{
+    background-color:#fff;
+    color: var(--red);
+    transform: scale(10.00);
+}
+body{
+    background-color: #000000;
+    color: #fff;
+}
+.Home .box.second{
+    justify-content: flex-start;
+}
+.box{
+    height: 100vh; 
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: inline-flex;
+  align-items: center;
+  padding-left: 50px;
+  color: #fff;
+  margin-right: 20px;
+  overflow: visible;
+
+  
+}
+.swiper-home-slider{
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+    -ms-overflow-style: none
+    padding: 0 2rem;
+}
+.swiper-home-slider::-webkit-scrollbar{
+    height: 8px;
+}
+.swiper-home-slider::-webkit-scrollbar-thumb{
+    background-color: #000000;
+    border-radius: 4px;
+}
+
+    
+
+
+.kakegurui {
+  background-image: url('yumeko.png');
+}
+.deathnote{
+    background-image: url('1189631.jpg');
+}
+.AttackOnTitan{
+    background-image: url('desktop-wallpaper-levi-ackerman.png');
+}
+.Onepiece{
+    background-image: url('one\ p.jpg');
+}
+.Naruto{
+    background-image: url('naruto\ website.jpg');
+}
+.Home .box{
+    justify-content: flex-start;
+    
+}
+.Home .box.second{
+    justify-content: flex-end;
+}
+.Home .content{
+    width: 50rem;
+}
+
+.Home .box .content h3{
+    font-size: 6rem;
+    color: #fff;
+    padding-top: 5rem;
+    text-transform: uppercase;
+}
+.Home .box .content p{
+    line-height: 2;
+    color: #fff;
+    font-size: 2.0rem;
+    padding: 1rem 0;
+    font-weight: bold;
+}
+
+/*ANIME section start*/
+
+.anime-section{
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+    -ms-overflow-style: none;
+    
+}
+.anime-section::-webkit-scrollbar{
+    height: 8px;
+}
+.anime-section::-webkit-scrollbar-thumb{
+    background-color: #000000;
+    border-radius: 4px;
+}
+
+
+.Anime .btn {
+  display: inline-block; /* Inline-block for flexibility */
+  padding: 12px 25px; /* Larger padding */
+  background-color: var(--red); /* Bold red */
+  color: #fff; /* White text */
+  border: 3px solid var(--red); /* Thicker border */
+  text-decoration: none;
+  border-radius: 8px; /* Rounded corners */
+  font-size: 1.5rem; /* Prominent text */
+  font-weight: bold;
+  transition: all 0.3s ease; /* Smooth transition */
+  text-transform: uppercase;
+  margin-top: 1rem; /* Space above button */
+  cursor: pointer; /* Hand cursor */
+  margin-left: 5px;
+  position: relative;
+  right: -5px;
+}
+
+/* Hover effect */
+.Anime .btn:hover {
+  background-color: #fff; /* White on hover */
+  color: var(--red); /* Red text on hover */
+  border-color: var(--red); /* Maintain border */
+  
+}
+
+
+.swiper anime-slider{
+    display: flex;
+    overflow-x: auto;
+    gap: 200px;
+    padding: 20px;
+    scroll-behavior: smooth;
+}
+.card-container{
+    display: flex;
+    overflow-x: auto;
+    gap: 200px;
+    padding: 20px;
+    scrollbar-width: thin;
+    
+}
+.card::-webkit-scrollbar{
+    height: 10px;
+}
+
+.card-container::-webkit-scrollbar-thumb{
+    background-color: #fff;
+    border-radius: 7px;
+}
+
+.card{
+    flex: 0 0 auto;
+    width: 299px;
+    height: 168px;
+    object-fit: cover;
+    background-color: #000000;
+    border: 2px solid #000000;
+    border-radius: 7px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    flex-direction: column;
+    min-height: 350px;
+    margin-right: 5px;
+    
+    
+}
+.card-description{
+    padding: 20px;
+    text-align: center;
+    font-size: 1.2em;
+    line-height: 1em;
+    flex-grow: 0;
+    word-wrap: break-word;
+    margin-bottom: 5rem;
+}
+/*ACTION section start*/
+
+/* Styles for Action section */
+.Action {
+  padding: 0;
+}
+
+.Action .action-box {
+  display: inline-flex !important;
+  flex-direction: column;
+  align-items: center;
+  width: 300px;
+  height: 350px;
+  margin-right: 150px;
+  overflow: visible;
+  background-size: contain !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+
+
+/* Shared styles (ensure these are in your CSS) */
+.slider-container {
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  white-space: nowrap;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  -ms-overflow-style: none;
+  padding: 5rem;
+}
+
+.slider-container::-webkit-scrollbar {
+  height: 8px;
+}
+
+.slider-container::-webkit-scrollbar-thumb {
+  background-color: #888;
+  border-radius: 4px;
+}
+
+.content {
+  width: 50rem;
+}
+
+.content h3 {
+  font-size: 1rem;
+  color: #fff;
+  padding-top: 8rem;
+  justify-items: center;
+  text-align: center;
+  
+  
+}
+
+.content p {
+  line-height: 1;
+  color: #fff;
+  font-size: 1rem;
+  padding: 1rem 0;
+  text-align: center;
+  justify-items: center;
+}
+
+.Action .btn {
+  display: inline-block; 
+  padding: 12px 25px; 
+  background-color: var(--red);
+  color: #fff; 
+  border: 3px solid var(--red); 
+  text-decoration: none;
+  border-radius: 8px; 
+  font-size: 1.5rem;
+  font-weight: bold;
+  transition: all 0.3s ease; 
+  text-transform: uppercase;
+  margin-top: 1rem; 
+  cursor: pointer; 
+  margin-left: 90px;
+  position: relative;
+  right: -90px;
+}
+
+.Action .btn:hover {
+  background-color: #fff; 
+  color: var(--red); 
+  border-color: var(--red); 
+  transform: scale(1.05); 
+}
+
+/*Romance section starts*/
+.Romance {
+  padding: 0;
+}
+
+.Romance .romance-box {
+  display: inline-flex !important;
+  flex-direction: column;
+  align-items: center;
+  width: 300px;
+  height: 350px;
+  margin-right: 150px;
+  overflow: visible;
+  background-size: contain !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+
+
+/* Shared styles (ensure these are in your CSS) */
+.slider-container {
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  white-space: nowrap;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  -ms-overflow-style: none;
+  padding: 5rem;
+}
+
+.slider-container::-webkit-scrollbar {
+  height: 8px;
+}
+
+.slider-container::-webkit-scrollbar-thumb {
+  background-color: #888;
+  border-radius: 4px;
+}
+
+.content {
+  width: 50rem;
+}
+
+.content h3 {
+  font-size: 1rem;
+  color: #fff;
+  padding-top: 8rem;
+  justify-items: center;
+  text-align: center;
+}
+
+.content p {
+  line-height: 1;
+  color: #fff;
+  font-size: 1rem;
+  padding: 1rem 0;
+  text-align: center;
+  justify-items: center;
+}
+
+.Romance .btn {
+  display: inline-block; /* Inline-block for flexibility */
+  padding: 12px 25px; /* Larger padding */
+  background-color: var(--red); /* Bold red */
+  color: #fff; /* White text */
+  border: 3px solid var(--red); /* Thicker border */
+  text-decoration: none;
+  border-radius: 8px; /* Rounded corners */
+  font-size: 1.5rem; /* Prominent text */
+  font-weight: bold;
+  transition: all 0.3s ease; /* Smooth transition */
+  text-transform: uppercase;
+  margin-top: 1rem; /* Space above button */
+  cursor: pointer; /* Hand cursor */
+  margin-left: 90px;
+  position: relative;
+  right: -90px;
+}
+
+/* Hover effect */
+.Romance .btn:hover {
+  background-color: #fff; /* White on hover */
+  color: var(--red); /* Red text on hover */
+  border-color: var(--red); /* Maintain border */
+  transform: scale(1.05); /* Slight enlargement */
+}
+
+/*plot twist section starts*/
+
+.Plot {
+  padding: 0;
+}
+
+.Plot .plot-box {
+  display: inline-flex !important;
+  flex-direction: column;
+  align-items: center;
+  width: 300px;
+  height: 350px;
+  margin-right: 150px;
+  overflow: visible;
+  background-size: contain !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+
+
+/* Shared styles (ensure these are in your CSS) */
+.slider-container {
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  white-space: nowrap;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  -ms-overflow-style: none;
+  padding: 5rem;
+}
+
+.slider-container::-webkit-scrollbar {
+  height: 8px;
+}
+
+.slider-container::-webkit-scrollbar-thumb {
+  background-color: #888;
+  border-radius: 4px;
+}
+
+.content {
+  width: 50rem;
+}
+
+.content h3 {
+  font-size: 1rem;
+  color: #fff;
+  padding-top: 8rem;
+  justify-items: center;
+  text-align: center;
+  margin-top: -60px;
+}
+
+.content p {
+  line-height: 1;
+  color: #fff;
+  font-size: 1rem;
+  padding: 1rem 0;
+  text-align: center;
+  justify-items: center;
+}
+
+.Plot  .btn {
+  display: inline-block; /* Inline-block for flexibility */
+  padding: 12px 25px; /* Larger padding */
+  background-color: var(--red); /* Bold red */
+  color: #fff; /* White text */
+  border: 3px solid var(--red); /* Thicker border */
+  text-decoration: none;
+  border-radius: 8px; /* Rounded corners */
+  font-size: 1.5rem; /* Prominent text */
+  font-weight: bold;
+  transition: all 0.3s ease; /* Smooth transition */
+  text-transform: uppercase;
+  margin-top: 1rem; /* Space above button */
+  cursor: pointer; /* Hand cursor */
+  margin-left: 90px;
+  position: relative;
+  right: -90px;
+}
+
+/* Hover effect */
+.Plot .btn:hover {
+  background-color: #fff; /* White on hover */
+  color: var(--red); /* Red text on hover */
+  border-color: var(--red); /* Maintain border */
+  transform: scale(1.05); /* Slight enlargement */
+}
+
+/*child section starts*/
+
+.Child {
+  padding: 0;
+}
+
+.Child .child-box {
+  display: inline-flex !important;
+  flex-direction: column;
+  align-items: center;
+  width: 300px;
+  height: 350px;
+  margin-right: 150px;
+  overflow: visible;
+  background-size: contain !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+
+
+/* Shared styles (ensure these are in your CSS) */
+.slider-container {
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  white-space: nowrap;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  -ms-overflow-style: none;
+  padding: 5rem;
+}
+
+.slider-container::-webkit-scrollbar {
+  height: 8px;
+}
+
+.slider-container::-webkit-scrollbar-thumb {
+  background-color: #888;
+  border-radius: 4px;
+}
+
+.content {
+  width: 50rem;
+}
+
+.content h3 {
+  font-size: 1rem;
+  color: #fff;
+  padding-top: 8rem;
+  justify-items: center;
+  text-align: center;
+  margin-top: -60px;
+}
+
+.content p {
+  line-height: 1;
+  color: #fff;
+  font-size: 1rem;
+  padding: 1rem 0;
+  text-align: center;
+  justify-items: center;
+}
+
+.Child  .btn {
+  display: inline-block; /* Inline-block for flexibility */
+  padding: 12px 25px; /* Larger padding */
+  background-color: var(--red); /* Bold red */
+  color: #fff; /* White text */
+  border: 3px solid var(--red); /* Thicker border */
+  text-decoration: none;
+  border-radius: 8px; /* Rounded corners */
+  font-size: 1.5rem; /* Prominent text */
+  font-weight: bold;
+  transition: all 0.3s ease; /* Smooth transition */
+  text-transform: uppercase;
+  margin-top: 1rem; /* Space above button */
+  cursor: pointer; /* Hand cursor */
+  margin-left: 90px;
+  position: relative;
+  right: -90px;
+}
+
+/* Hover effect */
+.Child .btn:hover {
+  background-color: #fff; /* White on hover */
+  color: var(--red); /* Red text on hover */
+  border-color: var(--red); /* Maintain border */
+  transform: scale(1.05); /* Slight enlargement */
+}
+
+/*play button styling*/
+.Anime .play-btn,
+.Action .play-btn,
+.Romance .play-btn,
+.Plot .play-btn,
+.Child .play-btn{
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    padding: 12px 25px !important;
+    background-color:#000000 !important; /* Green color for distinction */
+    color: #fff !important;
+    border: 3px solid #fff !important;
+    text-decoration: none !important;
+    border-radius: 8px !important;
+    font-size: 1.5rem !important;
+    font-weight: bold !important;
+    transition: all 0.3s ease !important;
+    text-transform: uppercase !important;
+    margin: 0.5rem auto !important; /* Same margin for consistency */
+    width: 150px !important;
+    height: 20px !important;
+    line-height: 1.2 !important;
+}
+
+
+    
+.Anime .play-btn:hover,
+.Action .play-btn:hover,
+.Romance .play-btn:hover,
+.Plot .play-btn:hover,
+.Child .play-btn:hover{
+    background-color: #fff !important;
+    color: #000000 !important;
+    border-color: #fff !important;
+    transform: scale(1.05) !important;
+}
+
+/*copyright section*/
+
+.copyright{
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+.copyright .logo{
+  color: var(--red);
+  font-size: 2.1rem;
+  font-weight: bolder;
+}
+.copyright p{
+  font-size: 0.9rem;
+  color: var(--red);
+  font-size: 2rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+    
+    
+    
+
+
+
+   
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
